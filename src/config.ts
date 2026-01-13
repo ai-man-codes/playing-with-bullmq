@@ -6,10 +6,15 @@ export interface ImageJobData {
   filters: string[];
 }
 
+export interface EmailJobData {
+  email: string;
+}
+
 export const redisOptions: ConnectionOptions = {
   host: 'localhost',
   port: 6379,
   maxRetriesPerRequest: null,
 }
 
-export const QUEUE_NAME = 'image-processing-queue'
+export const IMAGE_QUEUE = 'image-processing-queue'
+export const EMAIL_QUEUE = 'email-processing-queue'
